@@ -58,6 +58,16 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_TrueStrike",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_ViciousMockery",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_BoomingBlade",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_TollTheDead",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_BurstingSinew",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_SorrowfulLash",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_PullingWeb",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL1"
 CanMerge 1
@@ -129,6 +139,36 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_ThunderousSmite",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_WrathfulSmite",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_BrandTheWeak",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_EnsnaringStrands",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ThornBladeEnsnaringStrike",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ExhortTheRisen",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_GhoulishTouch",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_SharsAegis",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_TyrsProtection",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_WoadsEnsnaringStrike",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_LunarBulwark",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_SelunesDream",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_MindTax",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_EnsnaringShock",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_StandLikeStone",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_TighteningOrbit",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ChallengeToDuel",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL2"
 CanMerge 1
@@ -166,6 +206,18 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_SpiritualWeapon",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_WardingBond",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ShadowBlade",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ProtectionFromMissiles",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_GentleWardingBond",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ShadowTeleportation",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_RaysOfFire",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_HowlOfTheDead",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL3"
 CanMerge 1
@@ -197,6 +249,22 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_PlantGrowth",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_SpiritGuardians",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_CelestialHaste",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_DraconicElementalWeapon",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ElementalAge",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ParalyzingRay",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_RayOfFear",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_WoundingRay",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_SummonQuotheTheRaven",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_HellflameCleave",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL4"
 CanMerge 1
@@ -216,6 +284,12 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_GuardianOfFaith",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_Invisibility_Greater",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_StaggeringSmite",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_BeckoningDarkness",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_KereskasFavour",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL5"
 CanMerge 1
@@ -266,6 +340,10 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_WallOfThorns",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_WindWalk",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ConjureShadowLanternWraith",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_PlanarAllyCambion",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL7"
 CanMerge 1
