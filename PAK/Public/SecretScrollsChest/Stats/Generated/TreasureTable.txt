@@ -169,6 +169,10 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_TighteningOrbit",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_ChallengeToDuel",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_LunarSmite",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ShieldOfScreams",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL2"
 CanMerge 1
@@ -315,6 +319,12 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_GreaterRestoration",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_InsectPlague",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_KeepersFee",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_Possession",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_SummonGildedHellsboar",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL6"
 CanMerge 1
@@ -344,6 +354,12 @@ new subtable "1,1"
 object category "I_OBJ_Scroll_ConjureShadowLanternWraith",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "I_OBJ_Scroll_PlanarAllyCambion",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_PromiseOfWealth",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ClosedFistOfBane",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_TyrantsBindings",1,0,0,0,0,0,0,0
 
 new treasuretable "SECRET_SCROLLS_LEVEL7"
 CanMerge 1
@@ -354,3 +370,9 @@ new treasuretable "SECRET_SCROLLS_LEVEL9"
 CanMerge 1
 new subtable "1,1"
 object category "I_OBJ_Scroll_PowerWordKill",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_PowerWordRuin",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_DivineRevelry",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_FormsculptTressym",1,0,0,0,0,0,0,0
